@@ -1,4 +1,0 @@
-interface:
-  display_name: "界面精修"
-  short_description: "从参考界面提炼排版与密度规则，精修现有产品并检查明暗主题与交互回归。"
-  default_prompt: "使用 $ui-refinement 检查当前界面的层级与间距，保留工作流，完成一轮可验证的局部精修。"
