@@ -1,4 +1,0 @@
-interface:
-  display_name: "按钮与图标动效"
-  short_description: "为按钮、图标与开关设计有状态的动效，验证反馈、取消与减少动态效果。"
-  default_prompt: "使用 $motion-controls 为当前页面的操作控件加入与真实结果同步的反馈，并测试键盘和取消路径。"
